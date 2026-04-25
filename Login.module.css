@@ -1,0 +1,56 @@
+.aboutPage {
+  padding: 80px 0;
+}
+
+.storySection, .chefSection {
+  display: flex;
+  align-items: center;
+  gap: 60px;
+  margin-top: 60px;
+}
+
+.imageWrapper {
+  flex: 1;
+  position: relative;
+}
+
+.imageWrapper img {
+  width: 100%;
+  border-radius: var(--radius-lg);
+  box-shadow: var(--shadow-lg);
+}
+
+.textContent {
+  flex: 1;
+}
+
+.textContent h3 {
+  font-family: 'Playfair Display', serif;
+  font-size: 2.5rem;
+  margin-bottom: 24px;
+  color: var(--primary);
+}
+
+.textContent h4 {
+  font-size: 1.25rem;
+  color: var(--text-main);
+  margin-bottom: 16px;
+}
+
+.textContent p {
+  color: var(--text-muted);
+  font-size: 1.1rem;
+  margin-bottom: 16px;
+  line-height: 1.8;
+}
+
+@media (max-width: 900px) {
+  .storySection, .chefSection {
+    flex-direction: column;
+    text-align: center;
+  }
+  
+  .chefSection {
+    flex-direction: column-reverse;
+  }
+}
